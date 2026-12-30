@@ -185,3 +185,7 @@ msgstr "Almacén del usuario"
 msgctxt "view:stock.configuration:"
 msgid "Product Quantity"
 msgstr "Cantidad de producto"
+
+msgctxt "model:stock.configuration.product_quantity,string:"
+msgid "Stock Configuration Product Quantity"
+msgstr "Configuración de existencias de la cantidad de producto"

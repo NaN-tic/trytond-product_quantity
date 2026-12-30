@@ -185,3 +185,7 @@ msgstr "Magatzem de l'usuari"
 msgctxt "view:stock.configuration:"
 msgid "Product Quantity"
 msgstr "Quantitat de producte"
+
+msgctxt "model:stock.configuration.product_quantity,string:"
+msgid "Stock Configuration Product Quantity"
+msgstr "Configuració d'estoc de la quantitat de producte"
